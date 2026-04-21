@@ -1,0 +1,52 @@
+---
+// 作成したLayoutコンポーネントを読み込む
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="トップページ | 日向坂で会いましょう">
+  
+  <main class="site-main">
+    <section class="hero-section">
+      <h1 class="section-title">番組情報</h1>
+      <p class="section-description">番組の見どころや、過去の放送回をご紹介します。</p>
+      <a href="#" class="cta-button">詳しく見る</a>
+    </section>
+  </main>
+
+</Layout>
+
+<style>
+  /* --- このページ（トップページ）だけで使うCSS --- */
+  .hero-section {
+    text-align: center;
+    max-width: 600px;
+  }
+
+  .section-title {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+
+  .section-description {
+    margin-bottom: 30px;
+    line-height: 1.6;
+  }
+
+  .cta-button {
+    display: inline-block;
+    background: linear-gradient(to right, var(--light-blue), var(--blue));
+    color: var(--text-white);
+    padding: 12px 24px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid var(--blue);
+    box-shadow: 0 3px 0 var(--blue), 0 6px 0 var(--blue);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .cta-button:hover {
+    transform: translateY(1px);
+    box-shadow: 0 2px 0 var(--blue), 0 4px 0 var(--blue);
+  }
+</style>

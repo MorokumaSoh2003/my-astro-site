@@ -1,0 +1,51 @@
+---
+// ここでヘッダーとフッターを読み込みます
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+// 各ページから「タイトル」を受け取れるようにする便利機能です
+const { title = "日向坂で会いましょう" } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{title}</title> </head>
+<body>
+
+  <Header />
+
+  <slot />
+
+  <Footer />
+
+</body>
+</html>
+
+<style is:global>
+  /* --- サイト全体で使うベースカラーと共通スタイル --- */
+  :root {
+    --bg-color: #ffffff;
+    --light-blue: #a3defa;
+    --blue: #40a9ff;
+    --pink: #f8c8dc;
+    --text-blue: #0088cc;
+    --text-white: #ffffff;
+  }
+
+  body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    color: var(--text-blue);
+  }
+
+  /* メインコンテンツ用の共通スタイルもここに置いておくと便利です */
+  .site-main {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+  }
+</style>

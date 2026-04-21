@@ -1,0 +1,69 @@
+<header class="site-header">
+  <div class="logo-container">
+    <div class="logo-popup">
+      <span class="logo-text jp">日向坂で会いましょう</span>
+      <div class="logo-ribbon">
+        <span class="logo-text en">Let's meet at HINATAZAKA</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+  /* --- ヘッダーとロゴのスタイルのみをここに移動 --- */
+  .site-header {
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .logo-popup {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: 
+      linear-gradient(90deg, var(--light-blue) 2px, transparent 2px),
+      linear-gradient(var(--light-blue) 2px, transparent 2px);
+    background-size: 8px 8px;
+    background-color: var(--bg-color);
+    padding: 20px 30px;
+    border: 4px solid var(--blue);
+    border-radius: 20px;
+    box-shadow: 0 4px 0 var(--blue), 0 8px 0 var(--blue);
+    transition: transform 0.2s;
+  }
+
+  .logo-popup:hover {
+    transform: translateY(2px);
+  }
+
+  .logo-text.jp {
+    font-size: 32px;
+    font-weight: bold;
+    background: linear-gradient(to right, var(--light-blue), var(--blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 20px;
+  }
+
+  .logo-ribbon {
+    background-color: var(--pink);
+    color: var(--text-white);
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 10px;
+    position: absolute;
+    bottom: -25px;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    box-shadow: 0 4px 0 color-mix(in srgb, var(--pink) 80%, black);
+  }
+
+  .logo-text.en {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+</style>
